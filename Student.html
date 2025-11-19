@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center" size="big"> STUDENT INFORMATION TABLE </h1>
+   <table border="3" align="center" cellpading="5" rowpading="5" >
+    <head >
+        <th style="color: rgba(3, 0, 5, 0.89); background-color: rgb(153, 89, 5);" >Student ID</th>
+        <th style="color: rgba(3, 0, 5, 0.89); background-color: rgb(153, 89, 5);" >Student full name</th>
+        <th style="color: rgba(5, 0, 10, 0.89); background-color: rgb(153, 89, 5);" >Student age</th>
+        <th style="color: rgba(3, 0, 5, 0.89); background-color: rgb(153, 89, 5);" >male/femail</th>
+        <th style="color: rgba(3, 0, 5, 0.89); background-color: rgb(153, 89, 5);" >Marks</th>
+        <th style="color: rgba(5, 0, 10, 0.89); background-color: rgb(153, 89, 5);">city</th>
+    </head>
+    <tr>
+        <td>2122</td>
+        <td>Ali Ahmad</td>
+        <td>18</td>
+        <td>male</td>
+        <td>90</td>
+        <td>Isblamabad</td>
+    </tr>
+    <tr><td>2123</td>
+    <td>Asmat ullah</td>
+    <td>17</td>
+    <td>male</td>
+    <td>85</td>
+    <td>Pindi</td>
+    </tr>
+    <tr>
+        <td>2124</td>
+        <td>M javed</td>
+        <td> 18 </td>
+        <td>male</td>
+        <td>70 </td>
+        <td> dG KHan</td>
+    </tr>
+    <tr>
+        <td>2125</td>
+        <td> Nalain Abbas</td>
+        <td> 16</td>
+        <td>male</td>
+        <td> 95</td>
+        <td> Islamabad</td>
+    </tr>
+    <tr>
+        <td>2126</td>
+        <td> shaher </td>
+        <td>20</td>
+        <td>male</td>
+        <td>93</td>
+        <td>mani B din</td>
+    </tr>
+    <tr>
+        <td>2127</td>
+        <td>noman </td>
+        <td> 21</td>
+        <td>male</td>
+        <td> 85</td>
+        <td>haripur</td>
+    </tr>
+   </table> 
+  <center><button   onclick="showStudentInfo()">Show Student Info</button></center> 
+  <center><button   onclick="showLabInfo()">Show Lab Info</button></center> 
+   <script>
+    function showStudentInfo() {
+
+console.log("Displaying student information...");
+window.alert("This webpage displays student records in an HTML table.");
+}
+function showLabInfo() {
+console.log("Displaying lab information...");
+window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+}
+   </script>
+
+</body>
+</html>
